@@ -9,7 +9,7 @@ Since 2026 I build LLM services: AI agents, RAG systems and evaluation of model 
 
 | Project | What it shows |
 |---|---|
-| [anti-scope-creep](https://github.com/vadimvvlasov/anti-scope-creep) | LLM contract review for freelancers, in production on AWS and Cloudflare. Eval on 52 held-out contracts: recall 0.85 (17 of 20 risks), precision 0.65-0.74; a plain prompt gets 2 of 10 findings right. Groq vs Gemini comparison, prompt injection tests, 450+ automated tests, CI/CD with manual approval for production |
+| [anti-scope-creep](https://github.com/vadimvvlasov/anti-scope-creep) ([live demo](https://anti-scope-creep.vadimvlasov.workers.dev/)) | LLM contract review for freelancers, in production on AWS and Cloudflare. Eval on 52 held-out contracts: recall 0.85 (17 of 20 risks), precision 0.65-0.74; a plain prompt gets 2 of 10 findings right. Groq vs Gemini comparison, prompt injection tests, 450+ automated tests, CI/CD with manual approval for production |
 | [llm-fact-checker](https://github.com/vadimvvlasov/llm-fact-checker) | RAG fact-checking of business reports: hybrid search (pgvector + full text), reranking, RAGAS evaluation, 79% correct verdicts on 76 claims |
 | [order-tracker](https://github.com/vadimvvlasov/order-tracker) | AI agent that took an error alert, found the bug and fixed it with regression tests |
 | [household-chores-manager](https://github.com/vadimvvlasov/household-chores-manager) | App built by a team of AI agents with PM, engineer and QA roles |
@@ -26,7 +26,10 @@ Since 2026 I build LLM services: AI agents, RAG systems and evaluation of model 
 | Satellite image download | 2.7x faster (retry pauses and a thread lock removed) |
 | Crop classification (Transformer Encoder) | location and acquisition week encoders: macro F1 +6.2% |
 
-Public demo: [satellite-field-segmentation](https://github.com/vadimvvlasov/satellite-field-segmentation), field boundary detection with ResUNet-A, geospatial post-processing, GeoPackage output.
+Public demos:
+
+- [Field map](https://app.field-map.workers.dev/demo): click a point on the map and get field boundaries for a 10 km cell from cloud-free Sentinel-2 imagery of the season; one model for the US, Brazil and Russia; GPU jobs on AWS or RunPod (live web app in demo mode, UI in Russian)
+- [satellite-field-segmentation](https://github.com/vadimvvlasov/satellite-field-segmentation): field boundary detection with ResUNet-A, geospatial post-processing, GeoPackage output
 
 ---
 
