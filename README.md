@@ -28,7 +28,7 @@ Since 2026 I build LLM services: AI agents, RAG systems and evaluation of model 
 
 Public demos:
 
-- [Field map](https://app.field-map.workers.dev/demo): click a point on the map and get field boundaries for a 10 km cell from cloud-free Sentinel-2 imagery of the season; one model for the US, Brazil and Russia; GPU jobs on AWS or RunPod (live web app in demo mode, UI in Russian)
+- [Field map](https://app.field-map.workers.dev/demo): my side project, field boundaries by click. Pick a point, a GPU runner finds field polygons in a 10 km cell from cloud-free Sentinel-2 imagery of the season. Stack: React + MapLibre, Hono on Cloudflare Workers, Neon Postgres + PostGIS, Dockerized GPU runner. Demo mode shows ready examples for the US, Brazil and Russia (UI in Russian)
 - [satellite-field-segmentation](https://github.com/vadimvvlasov/satellite-field-segmentation): field boundary detection with ResUNet-A, geospatial post-processing, GeoPackage output
 
 ---
